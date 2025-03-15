@@ -1,3 +1,3 @@
 ### Інтсрукція щодо розгортання проєкту
 1) Віртуальне середовище створюємо за допомогою Pip
-pip install -r requirements.txt
+> `pip install -r requirements.txt`
