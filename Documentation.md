@@ -1,5 +1,6 @@
 ### Інтсрукція щодо розгортання проєкту
 1) Віртуальне середовище створюємо за допомогою Pip
+> Можливо треба оновити pip до версії 25.0.1  `python.exe -m pip install --upgrade pip`
 > `pip install pipenv`
 > `pipenv shell`
 > `pip install -r requirements.txt`
