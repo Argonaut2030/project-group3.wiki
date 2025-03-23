@@ -1,5 +1,6 @@
 Інтсрукція щодо розгортання проєкту
 ### 0)Клонуємо репозиторій  в локальну папку
+>git clone https://github.com/Argonaut2030/project-group3
 
 ### 1) Віртуальне середовище створюємо за допомогою Pip
 > `pip install pipenv`
@@ -15,5 +16,5 @@
     Управління БД здійснвати через DBeaver.
     Створити окрему БД з назвою personal_assistant
 ### 4) Docker Composer
-### 5) Створити файл .env та прописати credentials
+### 5) Створити файл .env та прописати credentials по  шаблону
 ### 6) Мігруємо поля в базу даних `python manage.py migrate`
